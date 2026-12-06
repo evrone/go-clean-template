@@ -51,7 +51,7 @@ golang服务的整洁架构模板
 ## 内容
 
 - [领域](#领域)
-- [快速开始](#快速开始)
+- [快速开始](#quick-start)
 - [可观测性](#可观测性)
 - [工程架构](#工程架构)
 - [依赖注入](#依赖注入)
@@ -340,7 +340,7 @@ apiV2Group := app.Group("/v2")
 - 每个组都有自己的结构
 - 一个文件对应一个结构
   Repositories、webapi、rpc等业务逻辑结构被注入到业务逻辑结构中
-  (阅读 [依赖注入](#dependency-injection)).
+  (阅读 [依赖注入](#依赖注入)).
 
 #### `internal/repo/persistent`
 
