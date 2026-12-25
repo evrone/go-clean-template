@@ -76,6 +76,8 @@ jobs:
 
   integration-tests:
     name: runner / tests / integration
+    # Temporarily disabled: Google API is unreachable from GitHub Actions runners
+    if: false
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
